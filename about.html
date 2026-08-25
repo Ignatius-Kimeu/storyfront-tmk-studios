@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The TMK Experience — TMK Studios Nairobi</title>
+<meta name="description" content="From styling to direction, here's how a session at TMK Studios actually runs — a luxury portrait experience in Westlands, Nairobi.">
+<meta property="og:title" content="The TMK Experience — TMK Studios Nairobi">
+<meta property="og:description" content="From styling to direction, here's how a session at TMK Studios actually runs — a luxury portrait experience in Westlands, Nairobi.">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tmk-studios-demo.example/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og-image.jpg">
+<link rel="icon" type="image/jpeg" href="images/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121212;
+  --amber:#F29A1F;
+  --amber-deep:#C97114;
+  --bg:#FAF7F2;
+  --white:#FFFFFF;
+  --grey:#6B6660;
+  --line:rgba(18,18,18,0.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{overflow-x:clip; scroll-behavior:smooth;}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block;}
+a{color:inherit; text-decoration:none;}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+h1,h2,h3,h4{
+  font-family:'Space Grotesk',sans-serif; font-weight:700; line-height:1.05;
+  margin:0; letter-spacing:-0.01em;
+}
+.eyebrow{
+  font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:13px;
+  letter-spacing:0.12em; text-transform:uppercase; color:var(--amber-deep);
+  display:flex; align-items:center; gap:9px; margin-bottom:14px; flex-wrap:nowrap; white-space:nowrap;
+}
+.eyebrow .ring-motif{flex:none; line-height:0;}
+.eyebrow .ring-motif svg{display:block;}
+@media (max-width:420px){ .eyebrow{font-size:11.5px; white-space:normal;} }
+p{line-height:1.65; color:#2b2b2b; margin:0;}
+.btn{
+  display:inline-flex; align-items:center; gap:10px; padding:15px 26px;
+  border-radius:999px; font-family:'Space Grotesk',sans-serif; font-weight:600;
+  font-size:15px; cursor:pointer; border:none; transition:transform .15s ease, background .2s ease;
+}
+.btn-primary{background:var(--ink); color:var(--white);}
+.btn-primary:hover{background:var(--amber-deep); transform:translateY(-2px);}
+.btn-outline{background:transparent; color:var(--ink); border:1.5px solid var(--ink);}
+.btn-outline:hover{background:var(--ink); color:var(--white); transform:translateY(-2px);}
+.btn-amber{background:var(--amber); color:var(--ink);}
+.btn-amber:hover{background:var(--amber-deep); color:var(--white); transform:translateY(-2px);}
+
+/* Header */
+header.site{
+  position:sticky; top:0; z-index:100; background:rgba(250,247,242,0.92);
+  backdrop-filter:none; -webkit-backdrop-filter:none;
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 24px; max-width:var(--maxw); margin:0 auto;
+}
+.brand{display:flex; align-items:center; gap:10px;}
+.brand img{width:34px; height:34px; border-radius:8px;}
+.brand-text{font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:19px; letter-spacing:-0.01em;}
+.brand-text span{color:var(--amber-deep);}
+nav.links{display:flex; gap:30px; align-items:center;}
+nav.links a{font-family:'Space Grotesk',sans-serif; font-weight:500; font-size:14.5px; padding:6px 0; border-bottom:2px solid transparent;}
+nav.links a.active, nav.links a:hover{border-bottom-color:var(--amber);}
+.nav-cta{display:flex; gap:10px; align-items:center;}
+.nav-cta .btn{padding:10px 18px; font-size:13.5px;}
+.burger{display:none; width:26px; height:20px; flex-direction:column; justify-content:space-between; cursor:pointer; background:none; border:none; padding:0;}
+.burger span{display:block; height:2px; background:var(--ink); border-radius:2px;}
+.mobile-panel{
+  display:none; position:fixed; inset:0 0 0 auto; width:78%; max-width:340px;
+  background:var(--white); z-index:200; padding:90px 28px 28px;
+  transform:translateX(100%); transition:transform .3s ease; box-shadow:-10px 0 40px rgba(0,0,0,.12);
+}
+.mobile-panel.open{transform:translateX(0);}
+.mobile-panel a{display:block; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; padding:14px 0; border-bottom:1px solid var(--line);}
+.scrim{display:none; position:fixed; inset:0; background:rgba(18,18,18,.4); z-index:150; opacity:0; transition:opacity .3s;}
+.scrim.open{display:block; opacity:1;}
+
+@media (max-width:880px){
+  nav.links, .nav-cta{display:none;}
+  .burger{display:flex;}
+  .mobile-panel{display:flex; flex-direction:column;}
+}
+
+/* Floating WhatsApp — recolored to brand (amber/ink), not default WhatsApp green */
+.wa-float{
+  position:fixed; right:20px; bottom:20px; z-index:180;
+  width:58px; height:58px; border-radius:50%; background:var(--amber);
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 8px 24px rgba(242,154,31,.45); transition:transform .2s, background .2s;
+  border:2px solid var(--ink);
+}
+.wa-float:hover{transform:scale(1.08); background:var(--amber-deep);}
+.wa-float svg{width:28px; height:28px; fill:var(--ink);}
+
+/* Reveal */
+.reveal{opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+@media (prefers-reduced-motion: reduce){.reveal{opacity:1; transform:none; transition:none;}}
+
+/* Ring motif (aperture) */
+.ring-motif{
+  width:1px; height:1px; position:relative;
+}
+.ring-motif svg{display:block;}
+
+/* Sections */
+section{padding:88px 0;}
+@media (max-width:700px){section{padding:56px 0;}}
+
+/* Footer */
+footer.site{background:var(--ink); color:var(--white); padding:56px 0 26px;}
+footer.site .wrap{display:flex; flex-wrap:wrap; gap:40px; justify-content:space-between;}
+footer.site .f-brand{display:flex; align-items:center; gap:10px; margin-bottom:14px;}
+footer.site .f-brand img{width:32px; height:32px; border-radius:7px;}
+footer.site .f-brand-text{font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:18px;}
+footer.site p{color:rgba(255,255,255,.65); font-size:14.5px;}
+footer.site h4{font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--amber); margin-bottom:14px; font-weight:600;}
+footer.site a.flink{display:block; color:rgba(255,255,255,.8); font-size:14.5px; margin-bottom:10px;}
+footer.site a.flink:hover{color:var(--amber);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12); margin-top:36px; padding-top:22px; text-align:center; color:rgba(255,255,255,.45); font-size:12.5px;}
+
+/* Responsive two-column layout helper */
+.two-col{ display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center; }
+.two-col.reverse{ direction:rtl; }
+.two-col.reverse > *{ direction:ltr; }
+.two-col.hero{ grid-template-columns:1.1fr 1fr; gap:56px; }
+@media (max-width:880px){
+  .two-col, .two-col.hero{ grid-template-columns:1fr !important; gap:28px !important; direction:ltr !important; }
+}
+
+/* Lightbox */
+.lightbox{
+  position:fixed; inset:0; background:rgba(10,10,10,.96); z-index:300;
+  display:none; align-items:center; justify-content:center; flex-direction:column;
+  padding:20px;
+}
+.lightbox.open{display:flex;}
+.lightbox img{max-width:min(920px,92vw); max-height:72vh; border-radius:6px; object-fit:contain;}
+.lightbox .lb-cap{color:rgba(255,255,255,.8); font-family:'Inter',sans-serif; font-size:14.5px; margin-top:16px; text-align:center; max-width:600px;}
+.lightbox .lb-count{color:rgba(255,255,255,.4); font-size:12.5px; margin-top:6px; letter-spacing:.05em;}
+.lb-close, .lb-prev, .lb-next{
+  position:absolute; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2);
+  color:#fff; width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  cursor:pointer; font-size:20px;
+}
+.lb-close{top:24px; right:24px;}
+.lb-prev{left:16px; top:50%; transform:translateY(-50%);}
+.lb-next{right:16px; top:50%; transform:translateY(-50%);}
+@media (max-width:700px){.lb-prev,.lb-next{width:38px;height:38px;}}
+</style>
+</head>
+<body>
+
+
+<header class="site">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.jpg" alt="TMK Studios logo">
+      <span class="brand-text">TMK<span> STUDIOS</span></span>
+    </a>
+    <nav class="links"><a href="index.html" class="">Home</a><a href="services.html" class="">Services</a><a href="gallery.html" class="">Gallery</a><a href="about.html" class="active">The Experience</a><a href="contact.html" class="">Contact</a></nav>
+    <div class="nav-cta">
+      <a class="btn btn-outline" href="tel:+254111502447">Call</a>
+      <a class="btn btn-amber" href="https://wa.me/254111502447?text=Hi%20TMK%20Studios%21%20I%20would%20like%20to%20book%20a%20session." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="scrim"></div>
+<div class="mobile-panel">
+  <a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="about.html">The Experience</a><a href="contact.html">Contact</a>
+  <a href="tel:+254111502447" style="margin-top:20px;">Call +254111502447</a>
+  <a href="https://wa.me/254111502447?text=Hi%20TMK%20Studios%21%20I%20would%20like%20to%20book%20a%20session." target="_blank" rel="noopener" style="color:#C97114;">WhatsApp us</a>
+</div>
+
+
+<section style="padding-top:56px; padding-bottom:40px;">
+  <div class="wrap">
+    <div class="eyebrow"><span class="ring-motif"><svg viewBox="0 0 100 100" width="18" height="18"><circle cx="50" cy="50" r="42" fill="none" stroke="#F29A1F" stroke-width="10"/><path d="M8 50 A42 42 0 0 1 92 50" fill="#F29A1F"/><circle cx="50" cy="50" r="16" fill="#F29A1F"/><path d="M34 50 A16 16 0 0 1 66 50" fill="#050608"/></svg></span>The TMK Experience</div>
+    <h1 style="font-size:clamp(32px,4.6vw,54px); max-width:760px;">It's more than a photo. It's your moment.</h1>
+    <p style="font-size:17px; max-width:560px; margin-top:18px;">TMK Studios is a Nairobi portrait &amp; brand photography studio built around one idea: every session should feel guided, comfortable, and entirely about you. Here's how a session actually runs, start to finish.</p>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="video-wrap reveal" style="position:relative; border-radius:18px; overflow:hidden; max-width:420px; margin:0 auto; aspect-ratio:9/16; background:#000;">
+      <video src="videos/studio-session.mp4" muted loop playsinline preload="metadata"
+        poster="images/studio-session-poster.jpg" style="width:100%; height:100%; object-fit:cover; display:block;"></video>
+      <button class="sound-btn" aria-label="Toggle sound" style="position:absolute; bottom:16px; right:16px; width:42px; height:42px; border-radius:50%; background:rgba(5,6,8,.6); border:1px solid rgba(255,255,255,.3); color:#fff; display:flex; align-items:center; justify-content:center; cursor:pointer;"></button>
+    </div>
+    <p style="text-align:center; font-size:13.5px; color:var(--grey); margin-top:14px;">Inside a TMK Studios session &middot; tap the icon for sound</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow"><span class="ring-motif"><svg viewBox="0 0 100 100" width="18" height="18"><circle cx="50" cy="50" r="42" fill="none" stroke="#F29A1F" stroke-width="10"/><path d="M8 50 A42 42 0 0 1 92 50" fill="#F29A1F"/><circle cx="50" cy="50" r="16" fill="#F29A1F"/><path d="M34 50 A16 16 0 0 1 66 50" fill="#050608"/></svg></span>The process</div>
+    <h2 style="font-size:clamp(26px,3.2vw,38px); max-width:640px;">Seven steps, the same care every time.</h2>
+    <div class="reveal" style="display:flex; flex-direction:column; margin-top:44px; border-top:1px solid var(--line);">
+
+      <div style="display:grid; grid-template-columns:70px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;">
+        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:26px; color:var(--amber);">01</div>
+        <div>
+          <h4 style="font-size:19px;">This is the TMK Experience</h4>
+          <p style="margin-top:6px; font-size:15px;">A luxury portrait experience crafted to celebrate you — not just a photo, a reflection of your story.</p>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:70px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;">
+        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:26px; color:var(--amber);">02</div>
+        <div>
+          <h4 style="font-size:19px;">It starts with your vision</h4>
+          <p style="margin-top:6px; font-size:15px;">We plan every detail together before the camera comes out — outfits, styling, colours, and mood.</p>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:70px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;">
+        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:26px; color:var(--amber);">03</div>
+        <div>
+          <h4 style="font-size:19px;">Every detail is intentional</h4>
+          <p style="margin-top:6px; font-size:15px;">From your outfit to your accessories, we style everything to elevate you — nothing is left to chance.</p>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:70px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;">
+        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:26px; color:var(--amber);">04</div>
+        <div>
+          <h4 style="font-size:19px;">We create the space for magic</h4>
+          <p style="margin-top:6px; font-size:15px;">Professional lighting, expert posing, and a comfortable space designed just for you.</p>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:70px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;">
+        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:26px; color:var(--amber);">05</div>
+        <div>
+          <h4 style="font-size:19px;">You relax, we handle the rest</h4>
+          <p style="margin-top:6px; font-size:15px;">From makeup touch-ups to direction, our team makes you feel confident and cared for.</p>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:70px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;">
+        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:26px; color:var(--amber);">06</div>
+        <div>
+          <h4 style="font-size:19px;">The results speak for themselves</h4>
+          <p style="margin-top:6px; font-size:15px;">Real stories, real transformations, timeless portraits you'll cherish for years.</p>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:70px 1fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;">
+        <div style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:26px; color:var(--amber);">07</div>
+        <div>
+          <h4 style="font-size:19px;">Your best portraits start here</h4>
+          <p style="margin-top:6px; font-size:15px;">Step into the TMK Experience and let's create timeless memories of you.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two-col">
+    <div class="reveal" style="border-radius:16px; overflow:hidden;">
+      <img src="images/editorial-colorblock.jpg" alt="Editorial portrait, colour-block styling" style="width:100%; height:auto; display:block;">
+    </div>
+    <div class="reveal" style="border-radius:16px; overflow:hidden;">
+      <img src="images/editorial-red.jpg" alt="Editorial portrait against a red backdrop" style="width:100%; height:auto; display:block;">
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:110px;">
+  <div class="wrap" style="text-align:center;">
+    <div class="eyebrow"><span class="ring-motif"><svg viewBox="0 0 100 100" width="18" height="18"><circle cx="50" cy="50" r="42" fill="none" stroke="#F29A1F" stroke-width="10"/><path d="M8 50 A42 42 0 0 1 92 50" fill="#F29A1F"/><circle cx="50" cy="50" r="16" fill="#F29A1F"/><path d="M34 50 A16 16 0 0 1 66 50" fill="#050608"/></svg></span>Ready when you are</div>
+    <h2 style="font-size:clamp(26px,3.4vw,38px); max-width:600px; margin:0 auto;">Beautiful. Powerful. You.</h2>
+    <a class="btn btn-primary" style="margin-top:26px;" href="https://wa.me/254111502447?text=Hi%20TMK%20Studios%21%20I%20would%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book your session</a>
+  </div>
+</section>
+
+
+<footer class="site">
+  <div class="wrap">
+    <div style="flex:1 1 260px;">
+      <div class="f-brand">
+        <img src="images/logo.jpg" alt="TMK Studios logo">
+        <span class="f-brand-text">TMK Studios</span>
+      </div>
+      <p>Nairobi portrait &amp; brand photography studio. Bold visuals, clean art, timeless stories.</p>
+    </div>
+    <div style="flex:1 1 160px;">
+      <h4>Explore</h4>
+      <a class="flink" href="services.html">Services</a>
+      <a class="flink" href="gallery.html">Gallery</a>
+      <a class="flink" href="about.html">The Experience</a>
+      <a class="flink" href="contact.html">Contact</a>
+    </div>
+    <div style="flex:1 1 220px;">
+      <h4>Visit</h4>
+      <p>Tulip Tower, 2nd Floor, Mpaka Road, Westlands, Nairobi</p>
+      <p style="margin-top:10px;">Open daily &middot; 9:00 AM &ndash; 6:00 PM</p>
+    </div>
+    <div style="flex:1 1 200px;">
+      <h4>Connect</h4>
+      <a class="flink" href="tel:+254111502447">+254111502447</a>
+      <a class="flink" href="https://wa.me/254111502447?text=Hi%20TMK%20Studios%21%20I%20would%20like%20to%20book%20a%20session." target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="flink" href="https://search.google.com/local/writereview?placeid=ChIJXybs030XLxgRPIPoWmsGScY" target="_blank" rel="noopener">Leave us a review</a>
+      <a class="flink" href="https://www.instagram.com/tmkstudios254/" target="_blank" rel="noopener">Instagram</a>
+      <a class="flink" href="https://www.tiktok.com/@tmk.studiosnairobi" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+  <div class="foot-bottom">&copy; TMK Studios &middot; Tulip Tower, Westlands, Nairobi</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/254111502447?text=Hi%20TMK%20Studios%21%20I%20would%20like%20to%20book%20a%20session." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.13c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.12.11-1.8-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.15-4.9-4.34-.14-.19-1.17-1.56-1.17-2.98s.75-2.11 1.02-2.4c.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.58.81 2.01.88 2.15.07.14.12.31.02.5-.09.19-.14.31-.28.47-.14.16-.29.36-.42.48-.14.13-.28.28-.12.55.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.18-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.46.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+</a>
+
+<script>
+// Mobile nav
+(function(){
+  var burger = document.querySelector('.burger');
+  var panel = document.querySelector('.mobile-panel');
+  var scrim = document.querySelector('.scrim');
+  if(!burger) return;
+  function toggle(open){
+    panel.classList.toggle('open', open);
+    scrim.classList.toggle('open', open);
+  }
+  burger.addEventListener('click', function(){ toggle(!panel.classList.contains('open')); });
+  scrim.addEventListener('click', function(){ toggle(false); });
+  panel.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ toggle(false); }); });
+})();
+
+// Scroll reveal
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in');}); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+    });
+  }, {threshold:0.12});
+  els.forEach(function(e){ io.observe(e); });
+  setTimeout(function(){ els.forEach(function(e){ e.classList.add('in'); }); }, 2500);
+})();
+
+// Video autoplay-on-scroll + sound toggle
+(function(){
+  var wraps = document.querySelectorAll('.video-wrap');
+  wraps.forEach(function(wrap){
+    var vid = wrap.querySelector('video');
+    var btn = wrap.querySelector('.sound-btn');
+    if(!vid) return;
+    vid.muted = true; vid.playsInline = true;
+    var iconOn = '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M3 10v4h4l5 5V5L7 10H3z"/><path d="M16.5 12c0-1.77-.77-3.29-2-4.24v8.48c1.23-.95 2-2.47 2-4.24z"/><path d="M18 4.5v1.71c2.89 1.23 5 4.36 5 7.79s-2.11 6.56-5 7.79v1.71c3.89-1.51 6.5-5.55 6.5-9.5S21.89 6.01 18 4.5z"/></svg>';
+    var iconOff = '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M3 10v4h4l5 5V5L7 10H3z"/><path d="M19 12l3-3-1.4-1.4-2.6 2.6-2.6-2.6L14 8.6l2.6 2.6-2.6 2.6 1.4 1.4 2.6-2.6 2.6 2.6L21 15l-2-3z"/></svg>';
+    if(btn){
+      btn.innerHTML = iconOff;
+      btn.addEventListener('click', function(){
+        vid.muted = !vid.muted;
+        btn.innerHTML = vid.muted ? iconOff : iconOn;
+      });
+    }
+    if('IntersectionObserver' in window){
+      var vio = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){ vid.play().catch(function(){}); }
+          else { vid.pause(); }
+        });
+      }, {threshold:0.5});
+      vio.observe(wrap);
+    } else { vid.play().catch(function(){}); }
+  });
+})();
+
+// Lightbox (gallery pages)
+(function(){
+  var tiles = document.querySelectorAll('[data-lightbox]');
+  if(!tiles.length) return;
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  var lbCount = document.getElementById('lb-count');
+  var items = Array.prototype.map.call(tiles, function(t){
+    return { src: t.getAttribute('data-full') || t.querySelector('img').src, cap: t.getAttribute('data-cap') || '' };
+  });
+  var idx = 0;
+  function show(i){
+    idx = (i + items.length) % items.length;
+    lbImg.src = items[idx].src;
+    lbCap.textContent = items[idx].cap;
+    lbCount.textContent = (idx+1) + ' / ' + items.length;
+  }
+  tiles.forEach(function(t, i){
+    t.addEventListener('click', function(){ show(i); lb.classList.add('open'); });
+  });
+  document.getElementById('lb-close').addEventListener('click', function(){ lb.classList.remove('open'); });
+  document.getElementById('lb-prev').addEventListener('click', function(){ show(idx-1); });
+  document.getElementById('lb-next').addEventListener('click', function(){ show(idx+1); });
+  lb.addEventListener('click', function(e){ if(e.target === lb) lb.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape') lb.classList.remove('open');
+    if(e.key === 'ArrowLeft') show(idx-1);
+    if(e.key === 'ArrowRight') show(idx+1);
+  });
+})();
+
+// Gallery filter (gallery page only)
+(function(){
+  var filterBtns = document.querySelectorAll('[data-filter]');
+  if(!filterBtns.length) return;
+  var tiles = document.querySelectorAll('.g-tile');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      tiles.forEach(function(t){
+        var show = (f === 'all' || t.getAttribute('data-cat') === f);
+        t.style.display = show ? '' : 'none';
+      });
+    });
+  });
+})();
+
+// Appointment request -> WhatsApp
+(function(){
+  var form = document.getElementById('appt-form');
+  if(!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('appt-name').value.trim();
+    var service = document.getElementById('appt-service').value;
+    var date = document.getElementById('appt-date').value.trim();
+    var notes = document.getElementById('appt-notes').value.trim();
+    var msg = "Hi TMK Studios! I'd like to request a session.%0A%0AName: " + encodeURIComponent(name) +
+      "%0AService: " + encodeURIComponent(service) +
+      "%0APreferred day/time: " + encodeURIComponent(date) +
+      (notes ? "%0ANotes: " + encodeURIComponent(notes) : "");
+    window.open("https://wa.me/254111502447?text=" + msg, "_blank");
+  });
+})();
+</script>
+</body></html>
+

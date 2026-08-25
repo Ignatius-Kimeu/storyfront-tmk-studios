@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hero-branding",
+    "cat": "branding",
+    "alt": "Personal branding portrait in a white power suit",
+    "file": "hero-branding.jpg",
+    "thumb": "hero-branding-thumb.jpg"
+  },
+  {
+    "id": "branding-close",
+    "cat": "branding",
+    "alt": "Personal branding close portrait",
+    "file": "branding-close.jpg",
+    "thumb": "branding-close-thumb.jpg"
+  },
+  {
+    "id": "branding-armchair",
+    "cat": "branding",
+    "alt": "Personal branding portrait, studio armchair",
+    "file": "branding-armchair.jpg",
+    "thumb": "branding-armchair-thumb.jpg"
+  },
+  {
+    "id": "corporate-tie",
+    "cat": "corporate",
+    "alt": "Corporate-style portrait with a tie detail",
+    "file": "corporate-tie.jpg",
+    "thumb": "corporate-tie-thumb.jpg"
+  },
+  {
+    "id": "corporate-blazer",
+    "cat": "corporate",
+    "alt": "Corporate-style portrait, blazer and tie",
+    "file": "corporate-blazer.jpg",
+    "thumb": "corporate-blazer-thumb.jpg"
+  },
+  {
+    "id": "corporate-cosmetics",
+    "cat": "corporate",
+    "alt": "Commercial beauty brand photography",
+    "file": "corporate-cosmetics.jpg",
+    "thumb": "corporate-cosmetics-thumb.jpg"
+  },
+  {
+    "id": "corporate-martell",
+    "cat": "corporate",
+    "alt": "Commercial brand photography",
+    "file": "corporate-martell.jpg",
+    "thumb": "corporate-martell-thumb.jpg"
+  },
+  {
+    "id": "corporate-activewear-1",
+    "cat": "corporate",
+    "alt": "Commercial brand campaign, activewear group",
+    "file": "corporate-activewear-1.jpg",
+    "thumb": "corporate-activewear-1-thumb.jpg"
+  },
+  {
+    "id": "corporate-activewear-2",
+    "cat": "corporate",
+    "alt": "Commercial brand campaign, activewear detail",
+    "file": "corporate-activewear-2.jpg",
+    "thumb": "corporate-activewear-2-thumb.jpg"
+  },
+  {
+    "id": "editorial-fur",
+    "cat": "editorial",
+    "alt": "Editorial portrait with a faux-fur collar",
+    "file": "editorial-fur.jpg",
+    "thumb": "editorial-fur-thumb.jpg"
+  },
+  {
+    "id": "editorial-beaded",
+    "cat": "editorial",
+    "alt": "Editorial portrait in a beaded gown",
+    "file": "editorial-beaded.jpg",
+    "thumb": "editorial-beaded-thumb.jpg"
+  },
+  {
+    "id": "editorial-maroon",
+    "cat": "editorial",
+    "alt": "Editorial portrait, backless gown",
+    "file": "editorial-maroon.jpg",
+    "thumb": "editorial-maroon-thumb.jpg"
+  },
+  {
+    "id": "editorial-colorblock",
+    "cat": "editorial",
+    "alt": "Editorial portrait, colour-block styling",
+    "file": "editorial-colorblock.jpg",
+    "thumb": "editorial-colorblock-thumb.jpg"
+  },
+  {
+    "id": "editorial-velvet",
+    "cat": "editorial",
+    "alt": "Editorial portrait in a velvet gown",
+    "file": "editorial-velvet.jpg",
+    "thumb": "editorial-velvet-thumb.jpg"
+  },
+  {
+    "id": "editorial-leopard",
+    "cat": "editorial",
+    "alt": "Editorial portrait in leopard print",
+    "file": "editorial-leopard.jpg",
+    "thumb": "editorial-leopard-thumb.jpg"
+  },
+  {
+    "id": "editorial-fringe",
+    "cat": "editorial",
+    "alt": "Editorial portrait in a fringed dress",
+    "file": "editorial-fringe.jpg",
+    "thumb": "editorial-fringe-thumb.jpg"
+  },
+  {
+    "id": "editorial-backless",
+    "cat": "editorial",
+    "alt": "Editorial portrait, backless white gown",
+    "file": "editorial-backless.jpg",
+    "thumb": "editorial-backless-thumb.jpg"
+  },
+  {
+    "id": "editorial-red",
+    "cat": "editorial",
+    "alt": "Editorial portrait against a red backdrop",
+    "file": "editorial-red.jpg",
+    "thumb": "editorial-red-thumb.jpg"
+  },
+  {
+    "id": "editorial-roses-1",
+    "cat": "editorial",
+    "alt": "Beauty portrait with white roses",
+    "file": "editorial-roses-1.jpg",
+    "thumb": "editorial-roses-1-thumb.jpg"
+  },
+  {
+    "id": "editorial-roses-2",
+    "cat": "editorial",
+    "alt": "Beauty portrait, dramatic lighting",
+    "file": "editorial-roses-2.jpg",
+    "thumb": "editorial-roses-2-thumb.jpg"
+  },
+  {
+    "id": "birthday-bouquet-1",
+    "cat": "birthday",
+    "alt": "Birthday portrait with a personalised rose bouquet",
+    "file": "birthday-bouquet-1.jpg",
+    "thumb": "birthday-bouquet-1-thumb.jpg"
+  },
+  {
+    "id": "birthday-bouquet-2",
+    "cat": "birthday",
+    "alt": "Birthday portrait, rose bouquet close-up",
+    "file": "birthday-bouquet-2.jpg",
+    "thumb": "birthday-bouquet-2-thumb.jpg"
+  },
+  {
+    "id": "birthday-confetti",
+    "cat": "birthday",
+    "alt": "Birthday celebration portrait with confetti and champagne",
+    "file": "birthday-confetti.jpg",
+    "thumb": "birthday-confetti-thumb.jpg"
+  },
+  {
+    "id": "birthday-tiara",
+    "cat": "birthday",
+    "alt": "Birthday portrait with a tiara and confetti",
+    "file": "birthday-tiara.jpg",
+    "thumb": "birthday-tiara-thumb.jpg"
+  },
+  {
+    "id": "birthday-popper",
+    "cat": "birthday",
+    "alt": "Birthday celebration portrait with a confetti popper",
+    "file": "birthday-popper.jpg",
+    "thumb": "birthday-popper-thumb.jpg"
+  },
+  {
+    "id": "family-maternity-1",
+    "cat": "family",
+    "alt": "Maternity session outdoors",
+    "file": "family-maternity-1.jpg",
+    "thumb": "family-maternity-1-thumb.jpg"
+  },
+  {
+    "id": "family-maternity-2",
+    "cat": "family",
+    "alt": "Maternity session with baby clothes and ultrasound photos",
+    "file": "family-maternity-2.jpg",
+    "thumb": "family-maternity-2-thumb.jpg"
+  },
+  {
+    "id": "family-couple-1",
+    "cat": "family",
+    "alt": "Couple portrait, detail",
+    "file": "family-couple-1.jpg",
+    "thumb": "family-couple-1-thumb.jpg"
+  },
+  {
+    "id": "family-couple-2",
+    "cat": "family",
+    "alt": "Couple portrait session",
+    "file": "family-couple-2.jpg",
+    "thumb": "family-couple-2-thumb.jpg"
+  },
+  {
+    "id": "graduation-1",
+    "cat": "graduation",
+    "alt": "Graduation portrait session",
+    "file": "graduation-1.jpg",
+    "thumb": "graduation-1-thumb.jpg"
+  }
+]
